@@ -31,11 +31,11 @@ I analyzed **22,099 hourly records from 33 Fitbit participants** covering April 
 
 ### Overall hourly activity
 
-![Average Fitbit steps by hour, with an overall peak at 6 PM](overall_hourly_activity.png)
+![Average Fitbit steps by hour, with an overall peak at 6 PM](visualizations/overall_hourly_activity.png)
 
 ### Weekday vs. weekend activity
 
-![Average Fitbit steps by hour, comparing weekdays and weekends](weekday_weekend_activity.png)
+![Average Fitbit steps by hour, comparing weekdays and weekends](visualizations/weekday_weekend_activity.png)
 
 ## Limitations
 
